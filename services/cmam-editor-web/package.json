@@ -1,0 +1,12 @@
+{
+  "name": "@cmam-editor/cmam-editor-web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "echo \"cmam-editor-web build placeholder\"",
+    "lint": "echo \"cmam-editor-web lint placeholder\"",
+    "test": "echo \"cmam-editor-web test placeholder\""
+  }
+}

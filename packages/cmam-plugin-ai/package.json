@@ -1,0 +1,15 @@
+{
+  "name": "@cmam-editor/cmam-plugin-ai",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "echo \"cmam-plugin-ai build placeholder\"",
+    "lint": "echo \"cmam-plugin-ai lint placeholder\"",
+    "test": "echo \"cmam-plugin-ai test placeholder\""
+  },
+  "dependencies": {
+    "@cmam-editor/cmam-plugin-api": "workspace:*"
+  }
+}

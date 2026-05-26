@@ -1,0 +1,15 @@
+{
+  "name": "@cmam-editor/cmam-plugin-templates",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "echo \"cmam-plugin-templates build placeholder\"",
+    "lint": "echo \"cmam-plugin-templates lint placeholder\"",
+    "test": "echo \"cmam-plugin-templates test placeholder\""
+  },
+  "dependencies": {
+    "@cmam-editor/cmam-plugin-api": "workspace:*"
+  }
+}

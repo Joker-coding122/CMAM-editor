@@ -1,0 +1,15 @@
+{
+  "name": "@cmam-editor/cmam-compile",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "echo \"cmam-compile build placeholder\"",
+    "lint": "echo \"cmam-compile lint placeholder\"",
+    "test": "echo \"cmam-compile test placeholder\""
+  },
+  "dependencies": {
+    "@cmam-editor/cmam-plugin-api": "workspace:*"
+  }
+}

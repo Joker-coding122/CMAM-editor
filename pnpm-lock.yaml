@@ -1,0 +1,59 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .: {}
+
+  packages/cmam-plugin-ai:
+    dependencies:
+      '@cmam-editor/cmam-plugin-api':
+        specifier: workspace:*
+        version: link:../cmam-plugin-api
+
+  packages/cmam-plugin-api: {}
+
+  packages/cmam-plugin-assets:
+    dependencies:
+      '@cmam-editor/cmam-plugin-api':
+        specifier: workspace:*
+        version: link:../cmam-plugin-api
+
+  packages/cmam-plugin-auth-cmam:
+    dependencies:
+      '@cmam-editor/cmam-plugin-api':
+        specifier: workspace:*
+        version: link:../cmam-plugin-api
+
+  packages/cmam-plugin-mmp:
+    dependencies:
+      '@cmam-editor/cmam-plugin-api':
+        specifier: workspace:*
+        version: link:../cmam-plugin-api
+
+  packages/cmam-plugin-templates:
+    dependencies:
+      '@cmam-editor/cmam-plugin-api':
+        specifier: workspace:*
+        version: link:../cmam-plugin-api
+
+  services/cmam-asset:
+    dependencies:
+      '@cmam-editor/cmam-plugin-api':
+        specifier: workspace:*
+        version: link:../../packages/cmam-plugin-api
+
+  services/cmam-collab: {}
+
+  services/cmam-compile:
+    dependencies:
+      '@cmam-editor/cmam-plugin-api':
+        specifier: workspace:*
+        version: link:../../packages/cmam-plugin-api
+
+  services/cmam-doc-sync: {}
+
+  services/cmam-editor-web: {}

@@ -1,0 +1,15 @@
+{
+  "name": "@cmam-editor/cmam-asset",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "echo \"cmam-asset build placeholder\"",
+    "lint": "echo \"cmam-asset lint placeholder\"",
+    "test": "echo \"cmam-asset test placeholder\""
+  },
+  "dependencies": {
+    "@cmam-editor/cmam-plugin-api": "workspace:*"
+  }
+}

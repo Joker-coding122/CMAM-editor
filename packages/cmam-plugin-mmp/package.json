@@ -1,0 +1,15 @@
+{
+  "name": "@cmam-editor/cmam-plugin-mmp",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "echo \"cmam-plugin-mmp build placeholder\"",
+    "lint": "echo \"cmam-plugin-mmp lint placeholder\"",
+    "test": "echo \"cmam-plugin-mmp test placeholder\""
+  },
+  "dependencies": {
+    "@cmam-editor/cmam-plugin-api": "workspace:*"
+  }
+}
