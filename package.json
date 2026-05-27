@@ -1,0 +1,15 @@
+{
+  "name": "cmam-editor",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev:server": "pnpm --filter @cmam-editor/cmam-editor-server dev",
+    "dev:shell": "pnpm --filter @cmam-editor/cmam-editor-shell dev",
+    "dev:token": "node scripts/cmam-dev-token.mjs",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test"
+  },
+  "devDependencies": {}
+}

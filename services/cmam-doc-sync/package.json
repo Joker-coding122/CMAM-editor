@@ -1,0 +1,12 @@
+{
+  "name": "@cmam-editor/cmam-doc-sync",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "echo \"cmam-doc-sync build placeholder\"",
+    "lint": "echo \"cmam-doc-sync lint placeholder\"",
+    "test": "echo \"cmam-doc-sync test placeholder\""
+  }
+}

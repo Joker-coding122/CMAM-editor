@@ -1,0 +1,30 @@
+{
+  "name": "@cmam-editor/cmam-editor-web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "echo \"cmam-editor-web lint placeholder\"",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@cmam-editor/cmam-compile": "workspace:*",
+    "@cmam-editor/cmam-embed-protocol": "workspace:*",
+    "@cmam-editor/cmam-plugin-ai": "workspace:*",
+    "@cmam-editor/cmam-plugin-assets": "workspace:*",
+    "@cmam-editor/cmam-plugin-api": "workspace:*",
+    "@cmam-editor/cmam-plugin-auth-cmam": "workspace:*",
+    "@cmam-editor/cmam-plugin-branding-default": "workspace:*",
+    "@cmam-editor/cmam-plugin-mmp": "workspace:*",
+    "@cmam-editor/cmam-plugin-templates": "workspace:*",
+    "pino": "^9.0.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.3",
+    "vitest": "^2.0.0"
+  }
+}

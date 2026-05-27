@@ -1,0 +1,43 @@
+\documentclass[UTF8]{ctexart}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{algorithm2e}
+\usepackage{listings}
+\usepackage{biblatex}
+
+\title{CMAM 数学建模论文冒烟测试}
+\author{CMAMSys}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+这是一份用于验证中文 XeLaTeX 编译环境的最小 MCM 风格文档。
+\end{abstract}
+
+\section{模型摘要}
+
+行间公式示例：
+\[
+  E = mc^2,\qquad
+  \min_{x \in \mathbf{R}^n} \|Ax-b\|_2^2
+\]
+
+\section{结果表格}
+
+\begin{table}[h]
+  \centering
+  \caption{示例结果}
+  \begin{tabular}{lrr}
+    \toprule
+    指标 & 基线 & 改进后 \\
+    \midrule
+    误差 & 0.128 & 0.074 \\
+    得分 & 82.5 & 91.3 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\end{document}

@@ -1,0 +1,24 @@
+{
+  "name": "@cmam-editor/cmam-editor-server",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/main.ts",
+  "scripts": {
+    "dev": "tsx src/main.ts",
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@cmam-editor/cmam-compile": "workspace:*",
+    "@cmam-editor/cmam-editor-web": "workspace:*",
+    "@cmam-editor/cmam-embed-protocol": "workspace:*",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.3",
+    "vitest": "^2.0.0"
+  }
+}
